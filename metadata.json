@@ -1,0 +1,6 @@
+{
+  "name": "Apex 360 & Sound — Luxury Event Showcase & Booking Engine",
+  "description": "High-energy luxury 360 Photo Booth & Mobile DJ showcase, interactive event package calculator, and instant WhatsApp booking engine for Dallas & Fort Worth.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
